@@ -1,0 +1,204 @@
+body{
+    background-image: url("../Img/espaço-space.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+
+h1{
+    font-family: cursive;
+    font-size: xx-large;
+    text-align: center;
+    color: slateblue;
+}
+
+p{
+    font-family:'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: medium;
+    color: rgb(50, 39, 211);
+    text-align: center;
+    text-decoration: dashed;
+}
+
+img{
+    width: 400px;
+    height: auto;
+    border: 2px solid #850c75;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+h2{
+   color: aqua;
+   text-align: center;
+}
+
+#punto{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    text-align: justify;
+    color: aqua;   
+}
+
+#img{
+    width: 200px;
+    height: fit-content;
+    border: 2px solid #063469;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+#img2{
+    width: 200px;
+    height: auto;
+    border: 2px solid #3c0669;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+#img3{
+    width: 200px;
+    height: auto;
+    border: 2px solid #660669;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+ 
+#img4{
+    width: 200px;
+    height: auto;
+    border: 2px solid #690606;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+#img5{
+    width: 200px;
+    height: auto;
+    border: 2px solid #69061b;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+#img6{
+    width: 200px;
+    height: auto;
+    border: 2px solid #690606;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+#img7{
+    width: 200px;
+    height: auto;
+    border: 2px solid #693e06;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+table{
+    margin: 20%;
+    text-align: center;
+    font-family: sans-serif;
+    font-size: large;
+    color: #7c0c0c;
+}
+
+#mercurio{
+    width: 100px;
+    height: auto;
+    border: 2px solid #200669;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+#venus{
+    width: 100px;
+    height: auto;
+    border: 2px solid #200669;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+#tierra{
+    width: 100px;
+    height: auto;
+    border: 2px solid #200669;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+#marte{
+    width: 100px;
+    height: auto;
+    border: 2px solid #200669;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+#jupiter{
+    width: 100px;
+    height: auto;
+    border: 2px solid #200669;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+#urano{
+    width: 100px;
+    height: auto;
+    border: 2px solid #200669;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+#neptuno{
+    width: 100px;
+    height: auto;
+    border: 2px solid #200669;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+#vacio{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    text-align: justify;
+    color: aqua; 
+}
+
+#contenido{
+    font-family: fantasy;
+    font-size: large;
+    text-align: justify;
+    color: rgb(26, 108, 141);
+}
+
+#Susccribirse{
+    color: #660669;
+}
+
+footer{
+    font-family:'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: medium;
+    color: rgb(39, 199, 211);
+    text-align: center;
+    text-decoration: dashed;
+}

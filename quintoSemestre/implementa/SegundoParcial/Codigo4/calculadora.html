@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/css.css">
+    <title>Calculadora</title>
+</head>
+<body>
+    <table width="25%" border="1">
+        <tr>
+            <td colspan="4"><input type="text" id="pantalla" readonly></td>
+        </tr>
+        <tr>
+            <td><input type="button" value="7" id="siete" onclick="actualizarpantalla(this);"></button></td>
+            <td><input type="button" value="8" id="ocho" onclick="actualizarpantalla(this);"></td>
+            <td><input type="button" value="9" id="nueve" onclick="actualizarpantalla(this);"></td>
+            <td><input type="button" value="+" id="suma" onclick="operacion(this);"></td>
+        </tr>
+        <tr>
+            <td><input type="button" value="4" id="cuatro" onclick="actualizarpantalla(this);"></td>
+            <td><input type="button" value="5" id="cinco" onclick="actualizarpantalla(this);"></td>
+            <td><input type="button" value="6" id="seis" onclick="actualizarpantalla(this);"></td>
+            <td><input type="button" value="-" id="resta" onclick="operacion(this);"></td>
+        </tr>
+        <tr>
+            <td><input type="button" value="1" id="uno" onclick="actualizarpantalla(this);"></td>
+            <td><input type="button" value="2" id="dos" onclick="actualizarpantalla(this);"></td>
+            <td><input type="button" value="3" id="tres" onclick="actualizarpantalla(this);"></td>
+            <td><input type="button" value="*" id="multiplicacion" onclick="operacion(this);"></td>
+        </tr>
+        <tr>
+            <td><input type="button" value="/" id="divicion" onclick="operacion(this);"></td>
+            <td><input type="button" value="%" id="modulo" onclick="operacion(this);"></td>
+            <td><input type="button" value="^" id="potencia" onclick="operacion(this);"></td>
+            <td><input type="button" value="=" id="igual" onclick="resultado();"></td>
+        </tr>
+        <tr>
+            <td><input type="button" value="." id="punto"></td>
+        </tr>
+    </table>
+    <script src="js/js.js"></script>
+    <a href="../../../index.HTML">
+        <img src="../../../img/Home.png" alt="back"></a>
+</body>
+</html>
